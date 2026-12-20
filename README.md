@@ -1,10 +1,15 @@
 # IMCS — Intelligent Multithreaded Communication System
 
 An academic Operating Systems Design (CSE 323) platform combining a **real-time multi-user WebSocket communication system** with **six interactive OS laboratories** built with **FastAPI, Python `threading`/`queue`/`psutil`, SQLite (SQLAlchemy), React, Vite, Tailwind CSS, and Recharts**.
+Project Demo: https://youtu.be/D71OxlJFwnE
 
 ---
 
 ## Architecture Overview
+
+
+
+
 
 ```text
 React + Vite Frontend  ──(REST + JWT WebSockets)──▶  FastAPI + Uvicorn Backend
