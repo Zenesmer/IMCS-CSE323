@@ -81,7 +81,7 @@ python -m pytest backend/app/tests -v
 
 ---
 
-## Faculty Demonstration Checklist
+## Demonstration Checklist
 1. Open **Overview Dashboard** to verify backend PID, active threads, and live event feed.
 2. Open **Chat Application** in two browser tabs, register/log in two users, and exchange private + group messages in real time.
 3. Open **Thread Management**, run a concurrency test, pause/resume, and test cooperative cancellation.
