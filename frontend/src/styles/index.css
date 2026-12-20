@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-imcs-bg text-imcs-dark dark:bg-slate-950 dark:text-slate-100 font-sans;
+  }
+}
+
+.imcs-card {
+  @apply bg-imcs-card dark:bg-slate-900 border border-imcs-border dark:border-slate-800 rounded-2xl shadow-sm;
+}
+
+.imcs-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-imcs-green hover:bg-imcs-green-hover text-white font-medium text-sm transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.imcs-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl border border-imcs-border dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-imcs-bg dark:hover:bg-slate-700 text-imcs-dark dark:text-slate-200 font-medium text-sm transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.imcs-input {
+  @apply w-full px-3.5 py-2 rounded-xl border border-imcs-border dark:border-slate-700 bg-white dark:bg-slate-800 text-imcs-dark dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-imcs-green/40;
+}
